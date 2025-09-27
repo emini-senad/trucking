@@ -1,0 +1,9 @@
+# Ignore fleet data files
+fleet_trucks.txt
+fleet_trailers.txt
+fleet_drivers.txt
+fleet_assignments.txt
+
+# Ignore Python cache
+__pycache__/
+*.pyc
